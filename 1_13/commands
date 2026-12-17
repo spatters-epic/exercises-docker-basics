@@ -1,0 +1,2 @@
+docker build -t exercise-1-13 .
+docker run -p 127.0.0.1:8080:8080 exercise-1-13
