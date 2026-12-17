@@ -1,0 +1,2 @@
+docker build -t exercise-1-12 .
+docker run -p 127.0.0.1:5001:5001 exercise-1-12
